@@ -1,5 +1,5 @@
 {
-  "lastCheckAt": "2026-12-13 21:12:04",
+  "lastCheckAt": "2026-12-14 21:52:13",
   "items": [
     {
       "id": "https://cxcyxy.sxgkd.edu.cn/info/1036/4946.htm",
@@ -2196,6 +2196,21 @@
       "timeHints": [],
       "scope": "校级",
       "unit": "后勤保卫"
+    },
+    {
+      "id": "https://tw.sxgkd.edu.cn/info/1352/15542.htm",
+      "category": "学业考试",
+      "title": "2026“中国大学生自强之星”公益活动公示",
+      "date": "2026-12-07",
+      "source": "校团委 / 通知公告",
+      "url": "https://tw.sxgkd.edu.cn/info/1352/15542.htm",
+      "summary": "官网发布学业考试相关通知，面向相关学生提醒办理或参加事项。具体名单和要求以官网原文为准。",
+      "attachments": [],
+      "firstSeenAt": "2026-12-14 21:52:13",
+      "lastSeenAt": "2026-12-14 21:52:13",
+      "timeHints": [],
+      "scope": "校级",
+      "unit": "校团委"
     }
   ]
 }
