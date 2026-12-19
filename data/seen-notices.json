@@ -1,5 +1,5 @@
 {
-  "lastCheckAt": "2026-12-18 20:30:27",
+  "lastCheckAt": "2026-12-19 12:56:57",
   "items": [
     {
       "id": "https://cxcyxy.sxgkd.edu.cn/info/1036/4946.htm",
@@ -2211,6 +2211,26 @@
       "timeHints": [],
       "scope": "校级",
       "unit": "校团委"
+    },
+    {
+      "id": "https://www.sxgkd.edu.cn/info/1024/29726.htm",
+      "category": "学业考试",
+      "title": "山西工程科技职业大学2026年公开招聘博士研究生杨涛等2名拟聘人员公示",
+      "date": "2026-12-18",
+      "source": "学校主站 / 通知公告",
+      "url": "https://www.sxgkd.edu.cn/info/1024/29726.htm",
+      "summary": "官网发布学业考试相关通知，面向相关学生提醒办理或参加事项。具体名单和要求以官网原文为准。",
+      "attachments": [
+        {
+          "name": "山西工程科技职业大学2026年公开招聘博士研究生杨涛等2名拟聘人员名单.xlsx",
+          "url": "https://www.sxgkd.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1732861103&wbfileid=7A3FE966E8F7C2A179A3BF0EDC7A7E84"
+        }
+      ],
+      "firstSeenAt": "2026-12-19 12:56:57",
+      "lastSeenAt": "2026-12-19 12:56:57",
+      "timeHints": [],
+      "scope": "校级",
+      "unit": "学校主站"
     }
   ]
 }
